@@ -13,7 +13,7 @@ End Destination: Captured based on the Entry by the User in the Booking Screen.
 Map: There consists of a Map as seen above with a Start Pin & End Pin based on the Capture on the Booking Screen
 Add Coupon Section:
 
-
+![](https://github.com/defy2077/FOMO/blob/main/Checkout3.png?raw=true)
  
 As seen in the above wireframe, when a user clicks on the Coupons sections, the user will be directed to another screen called the Apply Coupons screen where the user will be able to select a set of available coupons. 
 A set of conditions will be present for the coupons depending on the type of coupon. It could be based on the type of card used, Ride cost , discount coupons, etc. 
