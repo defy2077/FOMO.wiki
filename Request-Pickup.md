@@ -10,7 +10,7 @@
 * Enter/Type
 * Pin location
 ### Vehicle Type
-* For now Only 1 vehicle type Mark Extinction II
+* The types of vehicle available
 ### Estimated Time
 ### Estimated Cost
 
