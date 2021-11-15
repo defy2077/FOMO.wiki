@@ -4,7 +4,7 @@ As a user, when I click on Book Cab/Vehicle, I am can view the Checkout screen w
  
 Checkout Screen:
 
-https://github.com/defy2077/FOMO/blob/main/Checkout2.png?raw=true
+![](https://github.com/defy2077/FOMO/blob/main/Checkout2.png?raw=true)
  
 Booking Details: 
 On the top of the Checkout screen, we have the Booking details. it consists of the following:
