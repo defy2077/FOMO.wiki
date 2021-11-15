@@ -1,1 +1,0 @@
-![](https://github.com/defy2077/FOMO/blob/main/Checkout1.png?raw=true)
