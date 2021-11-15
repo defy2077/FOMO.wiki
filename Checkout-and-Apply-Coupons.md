@@ -11,6 +11,7 @@ On the top of the Checkout screen, we have the Booking details. it consists of t
 Start Destination: Captured based on the Entry by the User in the Booking Screen.
 End Destination: Captured based on the Entry by the User in the Booking Screen.
 Map: There consists of a Map as seen above with a Start Pin & End Pin based on the Capture on the Booking Screen
+
 Add Coupon Section:
 
 ![](https://github.com/defy2077/FOMO/blob/main/Checkout3.png?raw=true)
